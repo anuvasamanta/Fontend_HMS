@@ -1,0 +1,135 @@
+/* Base navbar styles */
+.navbar-custom {
+  transition: all 0.3s ease-in-out;
+  padding: 15px 0;
+}
+
+/* Transparent background for hero section */
+.navbar-custom.transparent-bg {
+  background: transparent !important;
+  box-shadow: none;
+}
+
+.navbar-custom.transparent-bg .nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom.transparent-bg .nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* White background for other pages and scrolled state */
+.navbar-custom.white-bg {
+  background-color: white !important;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.navbar-custom.white-bg .nav-link {
+  color: #2c3e50 !important;
+  font-weight: 500;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom.white-bg .nav-link:hover {
+  color: #ffc107 !important;
+}
+
+/* Button styles for transparent background */
+.navbar-custom.transparent-bg .btn-outline-light {
+  border-color: white;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom.transparent-bg .btn-outline-light:hover {
+  background-color: #ffc107;
+  border-color: #ffc107;
+  color: #000;
+}
+
+/* Button styles for white background */
+.navbar-custom.white-bg .btn-outline-primary {
+  border-color: #007bff;
+  color: #007bff;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom.white-bg .btn-outline-primary:hover {
+  background-color: #007bff;
+  border-color: #007bff;
+  color: white;
+}
+
+.navbar-custom.white-bg .btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom.white-bg .btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+/* If you prefer yellow theme on white background, use this instead: */
+/*
+.navbar-custom.white-bg .btn-outline-warning {
+  border-color: #ffc107;
+  color: #ffc107;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom.white-bg .btn-outline-warning:hover {
+  background-color: #ffc107;
+  border-color: #ffc107;
+  color: #000;
+}
+
+.navbar-custom.white-bg .btn-warning {
+  background-color: #ffc107;
+  border-color: #ffc107;
+  color: #000;
+  transition: all 0.3s ease;
+}
+
+.navbar-custom.white-bg .btn-warning:hover {
+  background-color: #e0a800;
+  border-color: #e0a800;
+  color: #000;
+}
+*/
+
+/* Dropdown styles */
+.dropdown-menu {
+  border: none;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+}
+
+.dropdown-item {
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #ffc107;
+  color: #000;
+}
+
+/* Navbar toggle button color */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-custom.transparent-bg .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.navbar-custom.white-bg .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0, 0, 0, 0.7)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
